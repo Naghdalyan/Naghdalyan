@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**Naghdalyan/Naghdalyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Arman a Frontend Developer, soon also a Backend Developer. I am from Armenia.
 
-Here are some ideas to get you started:
+If an idea pops into my head, chances are i'll build it and ship it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is react, next, typescript, tailwind, and shadcn ui. My favorite tools are figma and procreate on my notebook.
+
+Although I am a beginner, I already have practical experience working on web projects.
+
+Here are some projects I built when I was just starting out.
+
+Projects:
+
+css html js
+[Finsweet Project](https://finsweet-theta-teal.vercel.app/)
+
+reactjs 
+[Selhono Project](https://selhono-tau.vercel.app/)
+
+Fun Fucts:
+
+ * I have a dog
+ * I love everything except waiting.
+ * Crash Landing on Love is my favorite dorama
+ * Hobbies: dorama, gym, boxing and building things 
