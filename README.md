@@ -12,11 +12,15 @@ Here are some projects I built when I was just starting out.
 
 Projects:
 
-css html js
+HTML CSS JS:
 [Finsweet Project](https://finsweet-theta-teal.vercel.app/)
 
-reactjs 
+ReactJS:
 [Selhono Project](https://selhono-tau.vercel.app/)
+
+NextJS:
+[Ceramic Landing Page](https://next-ceramic-one.vercel.app/)
+
 
 Fun Fucts:
 
